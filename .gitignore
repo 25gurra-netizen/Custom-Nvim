@@ -1,0 +1,15 @@
+# Editor junk
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and caches
+*.log
+*.tmp
+
+# Secrets (just in case)
+.env
+.env.*
+*.key
+*.pem
