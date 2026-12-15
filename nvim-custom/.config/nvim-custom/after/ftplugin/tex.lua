@@ -1,0 +1,1 @@
+-- Settings for tex files
