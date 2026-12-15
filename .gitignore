@@ -1,15 +1,27 @@
-# Editor junk
+# --- Editor junk ---
 *.swp
 *.swo
 *~
+*.bak
 .DS_Store
 
-# Logs and caches
+# --- Logs, caches, temp files ---
 *.log
 *.tmp
+.cache/
 
-# Secrets (just in case)
+# --- Compiled spell files (re-downloaded automatically; keep *.add word lists) ---
+*.spl
+*.sug
+
+# --- Secrets (just in case) ---
 .env
 .env.*
 *.key
 *.pem
+*.gpg
+.netrc
+.git-credentials
+
+# NOTE: lazy-lock.json is intentionally NOT ignored.
+# It pins plugin versions so a new laptop gets the same setup.
