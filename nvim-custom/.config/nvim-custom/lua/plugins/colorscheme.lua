@@ -1,7 +1,7 @@
 -- Easy knobs: change these and restart nvim
-local default_scheme = "kanagawa" -- "kanagawa" or "edge"
-local kanagawa_variant = "wave" -- "wave", "dragon" or "lotus"
-local edge_style = "aura" -- "default", "aura" or "neon"
+local default_scheme = "edge" -- "kanagawa" or "edge"
+local kanagawa_variant = "dragon" -- "wave", "dragon" or "lotus"
+local edge_style = "neon" -- "default", "aura" or "neon"
 
 return {
 	{

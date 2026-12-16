@@ -38,7 +38,7 @@ vim.opt.laststatus = 3           -- one global statusline
 vim.opt.termguicolors = true     -- needed for kanagawa and edge
 vim.opt.showmode = false         -- the mode is shown in the statusline later
 vim.opt.pumheight = 12           -- max height of completion menus
-vim.opt.list = true              -- show invisible characters
+vim.opt.list = false              -- show invisible characters
 vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 vim.opt.fillchars = { eob = " " }  -- hide the ~ on empty lines past the end
 
